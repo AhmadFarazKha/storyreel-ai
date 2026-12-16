@@ -1,0 +1,6 @@
+# StoryReel AI has zero runtime dependencies: the storyreel package is pure
+# Python 3.10+ standard library.
+#
+# Optional, only for scripts/run_demo.py (renders the storyboard / chart /
+# CLI evidence images):
+# Pillow>=10

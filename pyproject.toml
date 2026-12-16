@@ -1,0 +1,32 @@
+[build-system]
+requires = ["setuptools>=61"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "storyreel-ai"
+version = "1.0.0"
+description = "Story text in, multi-scene AI short-film production package out: character bible, continuity checking, shot plans, dialogue timing and Wan 2.2 / LTX-ComfyUI / hosted-API render manifests."
+readme = "README.md"
+requires-python = ">=3.10"
+license = { text = "MIT" }
+authors = [{ name = "Ahmad Faraz Khan" }]
+keywords = [
+    "ai-video-generation", "text-to-video", "wan2.2", "ltx-video", "comfyui",
+    "storyboard", "continuity", "character-consistency", "short-film",
+    "generative-ai", "prompt-engineering",
+]
+classifiers = [
+    "Programming Language :: Python :: 3",
+    "License :: OSI Approved :: MIT License",
+    "Topic :: Multimedia :: Video",
+    "Topic :: Scientific/Engineering :: Artificial Intelligence",
+]
+# Zero runtime dependencies by design: the storyreel package is pure
+# Python standard library. Pillow is only used by scripts/run_demo.py.
+dependencies = []
+
+[project.scripts]
+storyreel = "storyreel.cli:main"
+
+[tool.setuptools]
+packages = ["storyreel"]
