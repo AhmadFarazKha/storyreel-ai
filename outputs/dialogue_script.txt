@@ -1,0 +1,85 @@
+The Last Signal — dialogue & voiceover script
+============================================================
+
+Voice notes (locked per character):
+  MAYA: warm alto voice, measured pace, pauses before hard truths
+  ELIAS: low gravelly baritone, slow deliberate delivery, dry humour under pressure
+  NOOR: bright clear voice, fast when excited, softens on names that matter
+
+
+SCENE 1 — Lighthouse Control Room — Night
+------------------------------------------------------------
+[00:00:01.200] MAYA (warm alto voice, measured pace, pauses before hard truths):
+    Harbour control, this is Gull Rock light. Say again your position, over.
+[00:00:06.350] ELIAS (low gravelly baritone, slow deliberate delivery, dry humour under pressure):
+    Maya? Tell me that is really you on this frequency.
+[00:00:10.700] MAYA (warm alto voice, measured pace, pauses before hard truths):
+    Elias, your boat is tied up below me. I can see it from the window.
+[00:00:17.050] ELIAS (low gravelly baritone, slow deliberate delivery, dry humour under pressure):
+    Then whose hands are on this wheel, little sister?
+
+SCENE 2 — Lighthouse Control Room — Night
+------------------------------------------------------------
+[00:00:25.000] ELIAS (low gravelly baritone, slow deliberate delivery, dry humour under pressure):
+    That is father's hand. Same storm, same signal, same impossible boat.
+[00:00:29.750] MAYA (warm alto voice, measured pace, pauses before hard truths):
+    He wrote that he answered it, and the sea gave him back his brother.
+[00:00:35.700] ELIAS (low gravelly baritone, slow deliberate delivery, dry humour under pressure):
+    He never told us he had a brother to lose.
+[00:00:40.050] MAYA (warm alto voice, measured pace, pauses before hard truths):
+    He told the logbook. He just never told us.
+
+SCENE 3 — Lighthouse Gallery — Night
+------------------------------------------------------------
+[00:00:48.000] ELIAS (low gravelly baritone, slow deliberate delivery, dry humour under pressure):
+    If we answer, whatever it is comes closer. You know that, right?
+[00:00:53.150] MAYA (warm alto voice, measured pace, pauses before hard truths):
+    If we do not answer, someone out there stays lost. Father chose.
+[00:00:58.300] ELIAS (low gravelly baritone, slow deliberate delivery, dry humour under pressure):
+    Father also stopped sleeping for a year.
+[00:01:01.450] MAYA (warm alto voice, measured pace, pauses before hard truths):
+    Then we will take turns. Hold the rail, Elias. Watch with me.
+
+SCENE 4 — Harbour Steps — Dawn
+------------------------------------------------------------
+[00:01:10.600] NOOR (bright clear voice, fast when excited, softens on names that matter):
+    The automation crew found this on the steps. Nobody admits to leaving it.
+[00:01:16.150] MAYA (warm alto voice, measured pace, pauses before hard truths):
+    That key opens the old lamp room. It was lost before I was born.
+[00:01:22.100] NOOR (bright clear voice, fast when excited, softens on names that matter):
+    Then somebody wanted you to have it back, Maya.
+[00:01:26.050] MAYA (warm alto voice, measured pace, pauses before hard truths):
+    Or somebody wanted me to stop asking who returned it.
+
+SCENE 5 — Old Lamp Room — Morning
+------------------------------------------------------------
+[00:01:34.400] NOOR (bright clear voice, fast when excited, softens on names that matter):
+    That is your father on the left. Who is the man holding his shoulder?
+[00:01:40.350] MAYA (warm alto voice, measured pace, pauses before hard truths):
+    The brother the sea gave back. Look at the date, Noor. It is tomorrow.
+[00:01:46.300] NOOR (bright clear voice, fast when excited, softens on names that matter):
+    Photographs do not get to be dated tomorrow.
+[00:01:49.850] MAYA (warm alto voice, measured pace, pauses before hard truths):
+    This one does. And he is wearing Elias's coat.
+
+SCENE 6 — Harbour Pier — Golden Hour
+------------------------------------------------------------
+[00:01:57.800] ELIAS (low gravelly baritone, slow deliberate delivery, dry humour under pressure):
+    He has my face because the sea keeps what it is owed, Maya.
+[00:02:03.350] MAYA (warm alto voice, measured pace, pauses before hard truths):
+    Or because father asked it to. A brother for a brother, that was the price.
+[00:02:09.700] ELIAS (low gravelly baritone, slow deliberate delivery, dry humour under pressure):
+    Then tonight it collects. Unless we answer together.
+[00:02:13.250] NOOR (bright clear voice, fast when excited, softens on names that matter):
+    Whatever you two are planning, I am not filming it. I am helping.
+
+SCENE 7 — Lighthouse Control Room — Night
+------------------------------------------------------------
+[00:02:22.800] MAYA (warm alto voice, measured pace, pauses before hard truths):
+    Gull Rock light answering. We see you. Come home by the lamp.
+[00:02:27.950] ELIAS (low gravelly baritone, slow deliberate delivery, dry humour under pressure):
+    Tell him his brother kept the light. Tell him we kept it too.
+[00:02:33.500] NOOR (bright clear voice, fast when excited, softens on names that matter):
+    Signal is fading, Maya. Whatever you say, say it now.
+[00:02:37.850] MAYA (warm alto voice, measured pace, pauses before hard truths):
+    You are not lost. You were only waiting for us to answer.

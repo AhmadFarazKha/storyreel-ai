@@ -1,0 +1,1011 @@
+{
+  "film_title": "The Last Signal",
+  "logline": "On the night a lighthouse is automated, its keeper receives one final distress call from a boat that should not exist.",
+  "generated_by": "StoryReel AI (directing + continuity layer; a GPU backend renders the footage)",
+  "measured": {
+    "film_title": "The Last Signal",
+    "scenes": 7,
+    "characters": 3,
+    "dialogue_lines": 28,
+    "dialogue_words": 320,
+    "total_duration_seconds": 165.8,
+    "clip_segments": 23,
+    "continuity_warnings": {
+      "low": 1,
+      "medium": 2,
+      "high": 0,
+      "total": 3
+    },
+    "peak_drift_risk": 18,
+    "jobs_emitted": 37,
+    "jobs_by_backend": {
+      "wan22_jobs": 23,
+      "ltx_comfyui_workflows": 7,
+      "hosted_api_payloads": 7
+    },
+    "runtime_ms": 9.23
+  },
+  "story": {
+    "title": "The Last Signal",
+    "logline": "On the night a lighthouse is automated, its keeper receives one final distress call from a boat that should not exist.",
+    "source_name": "sample_story.txt",
+    "scene_count": 7,
+    "dialogue_words": 320,
+    "scenes": [
+      {
+        "index": 1,
+        "heading": "SCENE 1 - INT. LIGHTHOUSE CONTROL ROOM - NIGHT",
+        "interior_exterior": "INT",
+        "location": "Lighthouse Control Room",
+        "time_of_day": "Night",
+        "action_lines": [
+          "Rain hammers the glass while Maya watches the old radio and the open logbook on the desk. A signal lamp blinks in a pattern she has not seen since her father kept this light. Maya reaches for the radio as static folds into a voice."
+        ],
+        "dialogue": [
+          {
+            "speaker": "MAYA",
+            "text": "Harbour control, this is Gull Rock light. Say again your position, over.",
+            "scene_index": 1,
+            "order": 1,
+            "word_count": 12
+          },
+          {
+            "speaker": "ELIAS",
+            "text": "Maya? Tell me that is really you on this frequency.",
+            "scene_index": 1,
+            "order": 2,
+            "word_count": 10
+          },
+          {
+            "speaker": "MAYA",
+            "text": "Elias, your boat is tied up below me. I can see it from the window.",
+            "scene_index": 1,
+            "order": 3,
+            "word_count": 15
+          },
+          {
+            "speaker": "ELIAS",
+            "text": "Then whose hands are on this wheel, little sister?",
+            "scene_index": 1,
+            "order": 4,
+            "word_count": 9
+          }
+        ],
+        "wardrobe_overrides": {},
+        "declared_props": [
+          "radio",
+          "logbook",
+          "signal lamp"
+        ],
+        "transition": "",
+        "dialogue_words": 46,
+        "action_beats": 3,
+        "speakers": [
+          "MAYA",
+          "ELIAS"
+        ]
+      },
+      {
+        "index": 2,
+        "heading": "SCENE 2 - INT. LIGHTHOUSE CONTROL ROOM - NIGHT",
+        "interior_exterior": "INT",
+        "location": "Lighthouse Control Room",
+        "time_of_day": "Night",
+        "action_lines": [
+          "Maya opens the logbook to a page dated thirty years ago while Elias stands in the doorway, dripping rain onto the floorboards. The radio keeps breathing static between them. Maya turns the logbook so Elias can read their father's handwriting."
+        ],
+        "dialogue": [
+          {
+            "speaker": "ELIAS",
+            "text": "That is father's hand. Same storm, same signal, same impossible boat.",
+            "scene_index": 2,
+            "order": 5,
+            "word_count": 11
+          },
+          {
+            "speaker": "MAYA",
+            "text": "He wrote that he answered it, and the sea gave him back his brother.",
+            "scene_index": 2,
+            "order": 6,
+            "word_count": 14
+          },
+          {
+            "speaker": "ELIAS",
+            "text": "He never told us he had a brother to lose.",
+            "scene_index": 2,
+            "order": 7,
+            "word_count": 10
+          },
+          {
+            "speaker": "MAYA",
+            "text": "He told the logbook. He just never told us.",
+            "scene_index": 2,
+            "order": 8,
+            "word_count": 9
+          }
+        ],
+        "wardrobe_overrides": {},
+        "declared_props": [
+          "radio",
+          "logbook"
+        ],
+        "transition": "",
+        "dialogue_words": 44,
+        "action_beats": 3,
+        "speakers": [
+          "ELIAS",
+          "MAYA"
+        ]
+      },
+      {
+        "index": 3,
+        "heading": "SCENE 3 - EXT. LIGHTHOUSE GALLERY - NIGHT",
+        "interior_exterior": "EXT",
+        "location": "Lighthouse Gallery",
+        "time_of_day": "Night",
+        "action_lines": [
+          "Maya climbs onto the gallery with a lantern while Elias grips the rail and stares at the black water. Far below, a small boat rides the swell with its lamp answering theirs. Maya raises the lantern three times, slowly, the old family signal."
+        ],
+        "dialogue": [
+          {
+            "speaker": "ELIAS",
+            "text": "If we answer, whatever it is comes closer. You know that, right?",
+            "scene_index": 3,
+            "order": 9,
+            "word_count": 12
+          },
+          {
+            "speaker": "MAYA",
+            "text": "If we do not answer, someone out there stays lost. Father chose.",
+            "scene_index": 3,
+            "order": 10,
+            "word_count": 12
+          },
+          {
+            "speaker": "ELIAS",
+            "text": "Father also stopped sleeping for a year.",
+            "scene_index": 3,
+            "order": 11,
+            "word_count": 7
+          },
+          {
+            "speaker": "MAYA",
+            "text": "Then we will take turns. Hold the rail, Elias. Watch with me.",
+            "scene_index": 3,
+            "order": 12,
+            "word_count": 12
+          }
+        ],
+        "wardrobe_overrides": {},
+        "declared_props": [
+          "lantern",
+          "signal lamp"
+        ],
+        "transition": "moments later",
+        "dialogue_words": 43,
+        "action_beats": 3,
+        "speakers": [
+          "ELIAS",
+          "MAYA"
+        ]
+      },
+      {
+        "index": 4,
+        "heading": "SCENE 4 - EXT. HARBOUR STEPS - DAWN",
+        "interior_exterior": "EXT",
+        "location": "Harbour Steps",
+        "time_of_day": "Dawn",
+        "action_lines": [
+          "Maya walks down the harbour steps carrying the logbook while Noor waits beside a coiled rope and a brass key. The sea is flat and silver, and no boat is anchored anywhere. Noor holds up the brass key, still warm, stamped with the Gull Rock mark."
+        ],
+        "dialogue": [
+          {
+            "speaker": "NOOR",
+            "text": "The automation crew found this on the steps. Nobody admits to leaving it.",
+            "scene_index": 4,
+            "order": 13,
+            "word_count": 13
+          },
+          {
+            "speaker": "MAYA",
+            "text": "That key opens the old lamp room. It was lost before I was born.",
+            "scene_index": 4,
+            "order": 14,
+            "word_count": 14
+          },
+          {
+            "speaker": "NOOR",
+            "text": "Then somebody wanted you to have it back, Maya.",
+            "scene_index": 4,
+            "order": 15,
+            "word_count": 9
+          },
+          {
+            "speaker": "MAYA",
+            "text": "Or somebody wanted me to stop asking who returned it.",
+            "scene_index": 4,
+            "order": 16,
+            "word_count": 10
+          }
+        ],
+        "wardrobe_overrides": {
+          "MAYA": "a charcoal sweater and dark jeans, raincoat folded over one arm"
+        },
+        "declared_props": [
+          "logbook",
+          "brass key",
+          "rope"
+        ],
+        "transition": "by morning",
+        "dialogue_words": 46,
+        "action_beats": 3,
+        "speakers": [
+          "NOOR",
+          "MAYA"
+        ]
+      },
+      {
+        "index": 5,
+        "heading": "SCENE 5 - INT. OLD LAMP ROOM - MORNING",
+        "interior_exterior": "INT",
+        "location": "Old Lamp Room",
+        "time_of_day": "Morning",
+        "action_lines": [
+          "Maya unlocks the old lamp room with the brass key while Noor films the dust with her phone. Behind the great lens, a photograph is taped to the wall, showing two young men beside this same light. Maya lifts the photograph down with both hands."
+        ],
+        "dialogue": [
+          {
+            "speaker": "NOOR",
+            "text": "That is your father on the left. Who is the man holding his shoulder?",
+            "scene_index": 5,
+            "order": 17,
+            "word_count": 14
+          },
+          {
+            "speaker": "MAYA",
+            "text": "The brother the sea gave back. Look at the date, Noor. It is tomorrow.",
+            "scene_index": 5,
+            "order": 18,
+            "word_count": 14
+          },
+          {
+            "speaker": "NOOR",
+            "text": "Photographs do not get to be dated tomorrow.",
+            "scene_index": 5,
+            "order": 19,
+            "word_count": 8
+          },
+          {
+            "speaker": "MAYA",
+            "text": "This one does. And he is wearing Elias's coat.",
+            "scene_index": 5,
+            "order": 20,
+            "word_count": 9
+          }
+        ],
+        "wardrobe_overrides": {},
+        "declared_props": [
+          "brass key",
+          "photograph",
+          "phone"
+        ],
+        "transition": "later that morning",
+        "dialogue_words": 45,
+        "action_beats": 3,
+        "speakers": [
+          "NOOR",
+          "MAYA"
+        ]
+      },
+      {
+        "index": 6,
+        "heading": "SCENE 6 - EXT. HARBOUR PIER - GOLDEN HOUR",
+        "interior_exterior": "EXT",
+        "location": "Harbour Pier",
+        "time_of_day": "Golden Hour",
+        "action_lines": [
+          "Maya and Elias stand at the end of the harbour pier while Noor coils the rope beside a moored boat. Elias holds the photograph against the sunset, comparing the stranger's face to his own reflection in the water. Maya watches the lighthouse wake for its first automated night."
+        ],
+        "dialogue": [
+          {
+            "speaker": "ELIAS",
+            "text": "He has my face because the sea keeps what it is owed, Maya.",
+            "scene_index": 6,
+            "order": 21,
+            "word_count": 13
+          },
+          {
+            "speaker": "MAYA",
+            "text": "Or because father asked it to. A brother for a brother, that was the price.",
+            "scene_index": 6,
+            "order": 22,
+            "word_count": 15
+          },
+          {
+            "speaker": "ELIAS",
+            "text": "Then tonight it collects. Unless we answer together.",
+            "scene_index": 6,
+            "order": 23,
+            "word_count": 8
+          },
+          {
+            "speaker": "NOOR",
+            "text": "Whatever you two are planning, I am not filming it. I am helping.",
+            "scene_index": 6,
+            "order": 24,
+            "word_count": 13
+          }
+        ],
+        "wardrobe_overrides": {},
+        "declared_props": [
+          "photograph",
+          "rope",
+          "boat"
+        ],
+        "transition": "that evening",
+        "dialogue_words": 49,
+        "action_beats": 3,
+        "speakers": [
+          "ELIAS",
+          "MAYA",
+          "NOOR"
+        ]
+      },
+      {
+        "index": 7,
+        "heading": "SCENE 7 - INT. LIGHTHOUSE CONTROL ROOM - NIGHT",
+        "interior_exterior": "INT",
+        "location": "Lighthouse Control Room",
+        "time_of_day": "Night",
+        "action_lines": [
+          "Maya sits before the radio with the logbook open while Elias keeps one hand on the signal lamp and Noor watches the door. The static rises, and a young man's voice asks for the keeper by name. Maya smiles, presses the key, and answers like her father taught her."
+        ],
+        "dialogue": [
+          {
+            "speaker": "MAYA",
+            "text": "Gull Rock light answering. We see you. Come home by the lamp.",
+            "scene_index": 7,
+            "order": 25,
+            "word_count": 12
+          },
+          {
+            "speaker": "ELIAS",
+            "text": "Tell him his brother kept the light. Tell him we kept it too.",
+            "scene_index": 7,
+            "order": 26,
+            "word_count": 13
+          },
+          {
+            "speaker": "NOOR",
+            "text": "Signal is fading, Maya. Whatever you say, say it now.",
+            "scene_index": 7,
+            "order": 27,
+            "word_count": 10
+          },
+          {
+            "speaker": "MAYA",
+            "text": "You are not lost. You were only waiting for us to answer.",
+            "scene_index": 7,
+            "order": 28,
+            "word_count": 12
+          }
+        ],
+        "wardrobe_overrides": {},
+        "declared_props": [
+          "radio",
+          "logbook",
+          "signal lamp"
+        ],
+        "transition": "that night",
+        "dialogue_words": 47,
+        "action_beats": 3,
+        "speakers": [
+          "MAYA",
+          "ELIAS",
+          "NOOR"
+        ]
+      }
+    ]
+  },
+  "character_bible": [
+    {
+      "name": "MAYA",
+      "slug": "maya",
+      "appearance": "a woman in her mid-thirties, warm brown eyes, dark wavy hair tied back, a small scar through her left eyebrow, expressive hands",
+      "wardrobe": "a mustard-yellow raincoat over a charcoal sweater and dark jeans",
+      "voice_note": "warm alto voice, measured pace, pauses before hard truths",
+      "seed": 1871642620,
+      "first_scene": 1,
+      "dialogue_lines": 13,
+      "dialogue_words": 160,
+      "source": "declared",
+      "prompt_descriptor": "MAYA: a woman in her mid-thirties, warm brown eyes, dark wavy hair tied back, a small scar through her left eyebrow, expressive hands; wearing a mustard-yellow raincoat over a charcoal sweater and dark jeans"
+    },
+    {
+      "name": "ELIAS",
+      "slug": "elias",
+      "appearance": "a man in his early forties, silver-streaked hair cut short, deep-set grey eyes, weathered skin, a calm deliberate posture",
+      "wardrobe": "a worn navy peacoat, cream scarf and brown leather boots",
+      "voice_note": "low gravelly baritone, slow deliberate delivery, dry humour under pressure",
+      "seed": 1824005352,
+      "first_scene": 1,
+      "dialogue_lines": 9,
+      "dialogue_words": 93,
+      "source": "declared",
+      "prompt_descriptor": "ELIAS: a man in his early forties, silver-streaked hair cut short, deep-set grey eyes, weathered skin, a calm deliberate posture; wearing a worn navy peacoat, cream scarf and brown leather boots"
+    },
+    {
+      "name": "NOOR",
+      "slug": "noor",
+      "appearance": "a woman in her mid-twenties, bright hazel eyes, curly black hair, a quick half-smile, lean athletic build",
+      "wardrobe": "an olive field jacket over a white shirt and black trousers",
+      "voice_note": "bright clear voice, fast when excited, softens on names that matter",
+      "seed": 1358614860,
+      "first_scene": 4,
+      "dialogue_lines": 6,
+      "dialogue_words": 67,
+      "source": "declared",
+      "prompt_descriptor": "NOOR: a woman in her mid-twenties, bright hazel eyes, curly black hair, a quick half-smile, lean athletic build; wearing an olive field jacket over a white shirt and black trousers"
+    }
+  ],
+  "continuity_ledger": [
+    {
+      "scene_index": 1,
+      "location": "Lighthouse Control Room",
+      "time_of_day": "Night",
+      "characters_present": [
+        "MAYA",
+        "ELIAS"
+      ],
+      "wardrobe": {
+        "MAYA": "a mustard-yellow raincoat over a charcoal sweater and dark jeans",
+        "ELIAS": "a worn navy peacoat, cream scarf and brown leather boots"
+      },
+      "props": [
+        "radio",
+        "logbook",
+        "signal lamp"
+      ],
+      "drift_risk_score": 18,
+      "risk_level": "low",
+      "warnings": [
+        {
+          "scene_index": 1,
+          "code": "speaker_not_placed",
+          "severity": "medium",
+          "character": "ELIAS",
+          "message": "ELIAS has dialogue in scene 1 but is never named in the action lines; the render prompt may omit or misplace them.",
+          "points": 18
+        }
+      ]
+    },
+    {
+      "scene_index": 2,
+      "location": "Lighthouse Control Room",
+      "time_of_day": "Night",
+      "characters_present": [
+        "MAYA",
+        "ELIAS"
+      ],
+      "wardrobe": {
+        "MAYA": "a mustard-yellow raincoat over a charcoal sweater and dark jeans",
+        "ELIAS": "a worn navy peacoat, cream scarf and brown leather boots"
+      },
+      "props": [
+        "radio",
+        "logbook"
+      ],
+      "drift_risk_score": 8,
+      "risk_level": "low",
+      "warnings": [
+        {
+          "scene_index": 2,
+          "code": "prop_disappears",
+          "severity": "low",
+          "character": "",
+          "message": "Prop 'signal lamp' was in play in the previous scene at Lighthouse Control Room and is not mentioned here.",
+          "points": 8
+        }
+      ]
+    },
+    {
+      "scene_index": 3,
+      "location": "Lighthouse Gallery",
+      "time_of_day": "Night",
+      "characters_present": [
+        "MAYA",
+        "ELIAS"
+      ],
+      "wardrobe": {
+        "MAYA": "a mustard-yellow raincoat over a charcoal sweater and dark jeans",
+        "ELIAS": "a worn navy peacoat, cream scarf and brown leather boots"
+      },
+      "props": [
+        "lantern",
+        "signal lamp",
+        "boat"
+      ],
+      "drift_risk_score": 0,
+      "risk_level": "low",
+      "warnings": []
+    },
+    {
+      "scene_index": 4,
+      "location": "Harbour Steps",
+      "time_of_day": "Dawn",
+      "characters_present": [
+        "MAYA",
+        "NOOR"
+      ],
+      "wardrobe": {
+        "MAYA": "a charcoal sweater and dark jeans, raincoat folded over one arm",
+        "NOOR": "an olive field jacket over a white shirt and black trousers"
+      },
+      "props": [
+        "logbook",
+        "brass key",
+        "rope",
+        "boat"
+      ],
+      "drift_risk_score": 18,
+      "risk_level": "low",
+      "warnings": [
+        {
+          "scene_index": 4,
+          "code": "wardrobe_change",
+          "severity": "medium",
+          "character": "MAYA",
+          "message": "MAYA wardrobe changed from 'a mustard-yellow raincoat over a charcoal sweater and dark jeans' to 'a charcoal sweater and dark jeans, raincoat folded over one arm' across a location change; confirm the change is intentional.",
+          "points": 18
+        }
+      ]
+    },
+    {
+      "scene_index": 5,
+      "location": "Old Lamp Room",
+      "time_of_day": "Morning",
+      "characters_present": [
+        "MAYA",
+        "NOOR"
+      ],
+      "wardrobe": {
+        "MAYA": "a charcoal sweater and dark jeans, raincoat folded over one arm",
+        "NOOR": "an olive field jacket over a white shirt and black trousers"
+      },
+      "props": [
+        "brass key",
+        "photograph",
+        "phone"
+      ],
+      "drift_risk_score": 0,
+      "risk_level": "low",
+      "warnings": []
+    },
+    {
+      "scene_index": 6,
+      "location": "Harbour Pier",
+      "time_of_day": "Golden Hour",
+      "characters_present": [
+        "MAYA",
+        "ELIAS",
+        "NOOR"
+      ],
+      "wardrobe": {
+        "MAYA": "a charcoal sweater and dark jeans, raincoat folded over one arm",
+        "ELIAS": "a worn navy peacoat, cream scarf and brown leather boots",
+        "NOOR": "an olive field jacket over a white shirt and black trousers"
+      },
+      "props": [
+        "photograph",
+        "rope",
+        "boat"
+      ],
+      "drift_risk_score": 0,
+      "risk_level": "low",
+      "warnings": []
+    },
+    {
+      "scene_index": 7,
+      "location": "Lighthouse Control Room",
+      "time_of_day": "Night",
+      "characters_present": [
+        "MAYA",
+        "ELIAS",
+        "NOOR"
+      ],
+      "wardrobe": {
+        "MAYA": "a charcoal sweater and dark jeans, raincoat folded over one arm",
+        "ELIAS": "a worn navy peacoat, cream scarf and brown leather boots",
+        "NOOR": "an olive field jacket over a white shirt and black trousers"
+      },
+      "props": [
+        "radio",
+        "logbook",
+        "signal lamp",
+        "key"
+      ],
+      "drift_risk_score": 0,
+      "risk_level": "low",
+      "warnings": []
+    }
+  ],
+  "shot_plan": [
+    {
+      "scene_index": 1,
+      "heading": "SCENE 1 - INT. LIGHTHOUSE CONTROL ROOM - NIGHT",
+      "shot_size": "wide establishing shot",
+      "camera_move": "slow push-in",
+      "lighting": "moody night lighting, motivated practicals, deep shadows, cinematic contrast, interior practicals shaping the faces",
+      "lens_note": "24mm spherical lens, deep focus establishing geography",
+      "video_prompt": "Cinematic live-action short film, wide establishing shot, slow push-in. INT. Lighthouse Control Room — Night. Rain hammers the glass while Maya watches the old radio and the open logbook on the desk. A signal lamp blinks in a pattern she has not seen since her father kept this light. Maya reaches for the radio as static folds into a voice. Characters (keep identical in every clip): MAYA: a woman in her mid-thirties, warm brown eyes, dark wavy hair tied back, a small scar through her left eyebrow, expressive hands; wearing a mustard-yellow raincoat over a charcoal sweater and dark jeans; ELIAS: a man in his early forties, silver-streaked hair cut short, deep-set grey eyes, weathered skin, a calm deliberate posture; wearing a worn navy peacoat, cream scarf and brown leather boots. Lighting: moody night lighting, motivated practicals, deep shadows, cinematic contrast, interior practicals shaping the faces. Props in frame: radio, logbook, signal lamp. Photorealistic skin and fabric detail, consistent faces and wardrobe, natural lip movement synced to dialogue, shallow depth of field, film grain, 24fps motion.",
+      "negative_prompt": "identity drift, different person, changed wardrobe, changed hairstyle, extra limbs, deformed hands, morphing face, flicker, watermark, on-screen text, subtitles burned into frame, cartoon, CGI look, low resolution, blurry, duplicated character",
+      "duration_seconds": 23.8,
+      "dialogue_seconds": 18.4,
+      "action_seconds": 5.4,
+      "clip_segments": 3,
+      "seed": 63655438,
+      "characters": [
+        "MAYA",
+        "ELIAS"
+      ],
+      "coverage": [
+        "Master: wide establishing shot, slow push-in",
+        "Coverage: medium close-up on MAYA for dialogue",
+        "Coverage: medium close-up on ELIAS for dialogue",
+        "Insert: close-up detail of radio"
+      ]
+    },
+    {
+      "scene_index": 2,
+      "heading": "SCENE 2 - INT. LIGHTHOUSE CONTROL ROOM - NIGHT",
+      "shot_size": "medium wide shot",
+      "camera_move": "handheld, restrained energy",
+      "lighting": "moody night lighting, motivated practicals, deep shadows, cinematic contrast, interior practicals shaping the faces",
+      "lens_note": "35mm spherical lens, shallow depth of field",
+      "video_prompt": "Cinematic live-action short film, medium wide shot, handheld, restrained energy. INT. Lighthouse Control Room — Night. Maya opens the logbook to a page dated thirty years ago while Elias stands in the doorway, dripping rain onto the floorboards. The radio keeps breathing static between them. Maya turns the logbook so Elias can read their father's handwriting. Characters (keep identical in every clip): MAYA: a woman in her mid-thirties, warm brown eyes, dark wavy hair tied back, a small scar through her left eyebrow, expressive hands; wearing a mustard-yellow raincoat over a charcoal sweater and dark jeans; ELIAS: a man in his early forties, silver-streaked hair cut short, deep-set grey eyes, weathered skin, a calm deliberate posture; wearing a worn navy peacoat, cream scarf and brown leather boots. Lighting: moody night lighting, motivated practicals, deep shadows, cinematic contrast, interior practicals shaping the faces. Props in frame: radio, logbook. Photorealistic skin and fabric detail, consistent faces and wardrobe, natural lip movement synced to dialogue, shallow depth of field, film grain, 24fps motion.",
+      "negative_prompt": "identity drift, different person, changed wardrobe, changed hairstyle, extra limbs, deformed hands, morphing face, flicker, watermark, on-screen text, subtitles burned into frame, cartoon, CGI look, low resolution, blurry, duplicated character",
+      "duration_seconds": 23.0,
+      "dialogue_seconds": 17.6,
+      "action_seconds": 5.4,
+      "clip_segments": 3,
+      "seed": 217443319,
+      "characters": [
+        "MAYA",
+        "ELIAS"
+      ],
+      "coverage": [
+        "Master: medium wide shot, handheld, restrained energy",
+        "Coverage: medium close-up on MAYA for dialogue",
+        "Coverage: medium close-up on ELIAS for dialogue",
+        "Insert: close-up detail of radio"
+      ]
+    },
+    {
+      "scene_index": 3,
+      "heading": "SCENE 3 - EXT. LIGHTHOUSE GALLERY - NIGHT",
+      "shot_size": "medium close-up",
+      "camera_move": "slow push-in",
+      "lighting": "moody night lighting, motivated practicals, deep shadows, cinematic contrast, open-air depth with layered background",
+      "lens_note": "35mm spherical lens, shallow depth of field",
+      "video_prompt": "Cinematic live-action short film, medium close-up, slow push-in. EXT. Lighthouse Gallery — Night. Maya climbs onto the gallery with a lantern while Elias grips the rail and stares at the black water. Far below, a small boat rides the swell with its lamp answering theirs. Maya raises the lantern three times, slowly, the old family signal. Characters (keep identical in every clip): MAYA: a woman in her mid-thirties, warm brown eyes, dark wavy hair tied back, a small scar through her left eyebrow, expressive hands; wearing a mustard-yellow raincoat over a charcoal sweater and dark jeans; ELIAS: a man in his early forties, silver-streaked hair cut short, deep-set grey eyes, weathered skin, a calm deliberate posture; wearing a worn navy peacoat, cream scarf and brown leather boots. Lighting: moody night lighting, motivated practicals, deep shadows, cinematic contrast, open-air depth with layered background. Props in frame: lantern, signal lamp, boat. Photorealistic skin and fabric detail, consistent faces and wardrobe, natural lip movement synced to dialogue, shallow depth of field, film grain, 24fps motion.",
+      "negative_prompt": "identity drift, different person, changed wardrobe, changed hairstyle, extra limbs, deformed hands, morphing face, flicker, watermark, on-screen text, subtitles burned into frame, cartoon, CGI look, low resolution, blurry, duplicated character",
+      "duration_seconds": 22.6,
+      "dialogue_seconds": 17.2,
+      "action_seconds": 5.4,
+      "clip_segments": 3,
+      "seed": 1004677017,
+      "characters": [
+        "MAYA",
+        "ELIAS"
+      ],
+      "coverage": [
+        "Master: medium close-up, slow push-in",
+        "Coverage: medium close-up on MAYA for dialogue",
+        "Coverage: medium close-up on ELIAS for dialogue",
+        "Insert: close-up detail of lantern"
+      ]
+    },
+    {
+      "scene_index": 4,
+      "heading": "SCENE 4 - EXT. HARBOUR STEPS - DAWN",
+      "shot_size": "medium close-up",
+      "camera_move": "static locked-off frame",
+      "lighting": "soft blue-gold dawn light through haze, long shadows, open-air depth with layered background",
+      "lens_note": "35mm spherical lens, shallow depth of field",
+      "video_prompt": "Cinematic live-action short film, medium close-up, static locked-off frame. EXT. Harbour Steps — Dawn. Maya walks down the harbour steps carrying the logbook while Noor waits beside a coiled rope and a brass key. The sea is flat and silver, and no boat is anchored anywhere. Noor holds up the brass key, still warm, stamped with the Gull Rock mark. Characters (keep identical in every clip): MAYA: a woman in her mid-thirties, warm brown eyes, dark wavy hair tied back, a small scar through her left eyebrow, expressive hands; wearing a mustard-yellow raincoat over a charcoal sweater and dark jeans; NOOR: a woman in her mid-twenties, bright hazel eyes, curly black hair, a quick half-smile, lean athletic build; wearing an olive field jacket over a white shirt and black trousers. Lighting: soft blue-gold dawn light through haze, long shadows, open-air depth with layered background. Props in frame: logbook, brass key, rope, boat. Scene wardrobe (continuity ledger): MAYA wears a charcoal sweater and dark jeans, raincoat folded over one arm in this scene. Photorealistic skin and fabric detail, consistent faces and wardrobe, natural lip movement synced to dialogue, shallow depth of field, film grain, 24fps motion.",
+      "negative_prompt": "identity drift, different person, changed wardrobe, changed hairstyle, extra limbs, deformed hands, morphing face, flicker, watermark, on-screen text, subtitles burned into frame, cartoon, CGI look, low resolution, blurry, duplicated character",
+      "duration_seconds": 23.8,
+      "dialogue_seconds": 18.4,
+      "action_seconds": 5.4,
+      "clip_segments": 3,
+      "seed": 1386589341,
+      "characters": [
+        "MAYA",
+        "NOOR"
+      ],
+      "coverage": [
+        "Master: medium close-up, static locked-off frame",
+        "Coverage: medium close-up on MAYA for dialogue",
+        "Coverage: medium close-up on NOOR for dialogue",
+        "Insert: close-up detail of logbook"
+      ]
+    },
+    {
+      "scene_index": 5,
+      "heading": "SCENE 5 - INT. OLD LAMP ROOM - MORNING",
+      "shot_size": "medium close-up",
+      "camera_move": "static locked-off frame",
+      "lighting": "clean morning light, soft shadows, natural skin tones, interior practicals shaping the faces",
+      "lens_note": "35mm spherical lens, shallow depth of field",
+      "video_prompt": "Cinematic live-action short film, medium close-up, static locked-off frame. INT. Old Lamp Room — Morning. Maya unlocks the old lamp room with the brass key while Noor films the dust with her phone. Behind the great lens, a photograph is taped to the wall, showing two young men beside this same light. Maya lifts the photograph down with both hands. Characters (keep identical in every clip): MAYA: a woman in her mid-thirties, warm brown eyes, dark wavy hair tied back, a small scar through her left eyebrow, expressive hands; wearing a mustard-yellow raincoat over a charcoal sweater and dark jeans; NOOR: a woman in her mid-twenties, bright hazel eyes, curly black hair, a quick half-smile, lean athletic build; wearing an olive field jacket over a white shirt and black trousers. Lighting: clean morning light, soft shadows, natural skin tones, interior practicals shaping the faces. Props in frame: brass key, photograph, phone. Scene wardrobe (continuity ledger): MAYA wears a charcoal sweater and dark jeans, raincoat folded over one arm in this scene. Photorealistic skin and fabric detail, consistent faces and wardrobe, natural lip movement synced to dialogue, shallow depth of field, film grain, 24fps motion.",
+      "negative_prompt": "identity drift, different person, changed wardrobe, changed hairstyle, extra limbs, deformed hands, morphing face, flicker, watermark, on-screen text, subtitles burned into frame, cartoon, CGI look, low resolution, blurry, duplicated character",
+      "duration_seconds": 23.4,
+      "dialogue_seconds": 18.0,
+      "action_seconds": 5.4,
+      "clip_segments": 3,
+      "seed": 462487903,
+      "characters": [
+        "MAYA",
+        "NOOR"
+      ],
+      "coverage": [
+        "Master: medium close-up, static locked-off frame",
+        "Coverage: medium close-up on MAYA for dialogue",
+        "Coverage: medium close-up on NOOR for dialogue",
+        "Insert: close-up detail of brass key"
+      ]
+    },
+    {
+      "scene_index": 6,
+      "heading": "SCENE 6 - EXT. HARBOUR PIER - GOLDEN HOUR",
+      "shot_size": "medium close-up",
+      "camera_move": "handheld, restrained energy",
+      "lighting": "golden-hour backlight, warm rim light on hair and shoulders, open-air depth with layered background",
+      "lens_note": "35mm spherical lens, shallow depth of field",
+      "video_prompt": "Cinematic live-action short film, medium close-up, handheld, restrained energy. EXT. Harbour Pier — Golden Hour. Maya and Elias stand at the end of the harbour pier while Noor coils the rope beside a moored boat. Elias holds the photograph against the sunset, comparing the stranger's face to his own reflection in the water. Maya watches the lighthouse wake for its first automated night. Characters (keep identical in every clip): MAYA: a woman in her mid-thirties, warm brown eyes, dark wavy hair tied back, a small scar through her left eyebrow, expressive hands; wearing a mustard-yellow raincoat over a charcoal sweater and dark jeans; ELIAS: a man in his early forties, silver-streaked hair cut short, deep-set grey eyes, weathered skin, a calm deliberate posture; wearing a worn navy peacoat, cream scarf and brown leather boots; NOOR: a woman in her mid-twenties, bright hazel eyes, curly black hair, a quick half-smile, lean athletic build; wearing an olive field jacket over a white shirt and black trousers. Lighting: golden-hour backlight, warm rim light on hair and shoulders, open-air depth with layered background. Props in frame: photograph, rope, boat. Scene wardrobe (continuity ledger): MAYA wears a charcoal sweater and dark jeans, raincoat folded over one arm in this scene. Photorealistic skin and fabric detail, consistent faces and wardrobe, natural lip movement synced to dialogue, shallow depth of field, film grain, 24fps motion.",
+      "negative_prompt": "identity drift, different person, changed wardrobe, changed hairstyle, extra limbs, deformed hands, morphing face, flicker, watermark, on-screen text, subtitles burned into frame, cartoon, CGI look, low resolution, blurry, duplicated character",
+      "duration_seconds": 25.0,
+      "dialogue_seconds": 19.6,
+      "action_seconds": 5.4,
+      "clip_segments": 4,
+      "seed": 1995983396,
+      "characters": [
+        "MAYA",
+        "ELIAS",
+        "NOOR"
+      ],
+      "coverage": [
+        "Master: medium close-up, handheld, restrained energy",
+        "Coverage: medium close-up on MAYA for dialogue",
+        "Coverage: medium close-up on ELIAS for dialogue",
+        "Coverage: medium close-up on NOOR for dialogue",
+        "Insert: close-up detail of photograph"
+      ]
+    },
+    {
+      "scene_index": 7,
+      "heading": "SCENE 7 - INT. LIGHTHOUSE CONTROL ROOM - NIGHT",
+      "shot_size": "medium close-up",
+      "camera_move": "handheld, restrained energy",
+      "lighting": "moody night lighting, motivated practicals, deep shadows, cinematic contrast, interior practicals shaping the faces",
+      "lens_note": "35mm spherical lens, shallow depth of field",
+      "video_prompt": "Cinematic live-action short film, medium close-up, handheld, restrained energy. INT. Lighthouse Control Room — Night. Maya sits before the radio with the logbook open while Elias keeps one hand on the signal lamp and Noor watches the door. The static rises, and a young man's voice asks for the keeper by name. Maya smiles, presses the key, and answers like her father taught her. Characters (keep identical in every clip): MAYA: a woman in her mid-thirties, warm brown eyes, dark wavy hair tied back, a small scar through her left eyebrow, expressive hands; wearing a mustard-yellow raincoat over a charcoal sweater and dark jeans; ELIAS: a man in his early forties, silver-streaked hair cut short, deep-set grey eyes, weathered skin, a calm deliberate posture; wearing a worn navy peacoat, cream scarf and brown leather boots; NOOR: a woman in her mid-twenties, bright hazel eyes, curly black hair, a quick half-smile, lean athletic build; wearing an olive field jacket over a white shirt and black trousers. Lighting: moody night lighting, motivated practicals, deep shadows, cinematic contrast, interior practicals shaping the faces. Props in frame: radio, logbook, signal lamp, key. Scene wardrobe (continuity ledger): MAYA wears a charcoal sweater and dark jeans, raincoat folded over one arm in this scene. Photorealistic skin and fabric detail, consistent faces and wardrobe, natural lip movement synced to dialogue, shallow depth of field, film grain, 24fps motion.",
+      "negative_prompt": "identity drift, different person, changed wardrobe, changed hairstyle, extra limbs, deformed hands, morphing face, flicker, watermark, on-screen text, subtitles burned into frame, cartoon, CGI look, low resolution, blurry, duplicated character",
+      "duration_seconds": 24.2,
+      "dialogue_seconds": 18.8,
+      "action_seconds": 5.4,
+      "clip_segments": 4,
+      "seed": 1080376162,
+      "characters": [
+        "MAYA",
+        "ELIAS",
+        "NOOR"
+      ],
+      "coverage": [
+        "Master: medium close-up, handheld, restrained energy",
+        "Coverage: medium close-up on MAYA for dialogue",
+        "Coverage: medium close-up on ELIAS for dialogue",
+        "Coverage: medium close-up on NOOR for dialogue",
+        "Insert: close-up detail of radio"
+      ]
+    }
+  ],
+  "timeline": [
+    {
+      "scene_index": 1,
+      "speaker": "MAYA",
+      "text": "Harbour control, this is Gull Rock light. Say again your position, over.",
+      "start_seconds": 1.2,
+      "end_seconds": 6.0
+    },
+    {
+      "scene_index": 1,
+      "speaker": "ELIAS",
+      "text": "Maya? Tell me that is really you on this frequency.",
+      "start_seconds": 6.35,
+      "end_seconds": 10.35
+    },
+    {
+      "scene_index": 1,
+      "speaker": "MAYA",
+      "text": "Elias, your boat is tied up below me. I can see it from the window.",
+      "start_seconds": 10.7,
+      "end_seconds": 16.7
+    },
+    {
+      "scene_index": 1,
+      "speaker": "ELIAS",
+      "text": "Then whose hands are on this wheel, little sister?",
+      "start_seconds": 17.05,
+      "end_seconds": 20.65
+    },
+    {
+      "scene_index": 2,
+      "speaker": "ELIAS",
+      "text": "That is father's hand. Same storm, same signal, same impossible boat.",
+      "start_seconds": 25.0,
+      "end_seconds": 29.4
+    },
+    {
+      "scene_index": 2,
+      "speaker": "MAYA",
+      "text": "He wrote that he answered it, and the sea gave him back his brother.",
+      "start_seconds": 29.75,
+      "end_seconds": 35.35
+    },
+    {
+      "scene_index": 2,
+      "speaker": "ELIAS",
+      "text": "He never told us he had a brother to lose.",
+      "start_seconds": 35.7,
+      "end_seconds": 39.7
+    },
+    {
+      "scene_index": 2,
+      "speaker": "MAYA",
+      "text": "He told the logbook. He just never told us.",
+      "start_seconds": 40.05,
+      "end_seconds": 43.65
+    },
+    {
+      "scene_index": 3,
+      "speaker": "ELIAS",
+      "text": "If we answer, whatever it is comes closer. You know that, right?",
+      "start_seconds": 48.0,
+      "end_seconds": 52.8
+    },
+    {
+      "scene_index": 3,
+      "speaker": "MAYA",
+      "text": "If we do not answer, someone out there stays lost. Father chose.",
+      "start_seconds": 53.15,
+      "end_seconds": 57.95
+    },
+    {
+      "scene_index": 3,
+      "speaker": "ELIAS",
+      "text": "Father also stopped sleeping for a year.",
+      "start_seconds": 58.3,
+      "end_seconds": 61.1
+    },
+    {
+      "scene_index": 3,
+      "speaker": "MAYA",
+      "text": "Then we will take turns. Hold the rail, Elias. Watch with me.",
+      "start_seconds": 61.45,
+      "end_seconds": 66.25
+    },
+    {
+      "scene_index": 4,
+      "speaker": "NOOR",
+      "text": "The automation crew found this on the steps. Nobody admits to leaving it.",
+      "start_seconds": 70.6,
+      "end_seconds": 75.8
+    },
+    {
+      "scene_index": 4,
+      "speaker": "MAYA",
+      "text": "That key opens the old lamp room. It was lost before I was born.",
+      "start_seconds": 76.15,
+      "end_seconds": 81.75
+    },
+    {
+      "scene_index": 4,
+      "speaker": "NOOR",
+      "text": "Then somebody wanted you to have it back, Maya.",
+      "start_seconds": 82.1,
+      "end_seconds": 85.7
+    },
+    {
+      "scene_index": 4,
+      "speaker": "MAYA",
+      "text": "Or somebody wanted me to stop asking who returned it.",
+      "start_seconds": 86.05,
+      "end_seconds": 90.05
+    },
+    {
+      "scene_index": 5,
+      "speaker": "NOOR",
+      "text": "That is your father on the left. Who is the man holding his shoulder?",
+      "start_seconds": 94.4,
+      "end_seconds": 100.0
+    },
+    {
+      "scene_index": 5,
+      "speaker": "MAYA",
+      "text": "The brother the sea gave back. Look at the date, Noor. It is tomorrow.",
+      "start_seconds": 100.35,
+      "end_seconds": 105.95
+    },
+    {
+      "scene_index": 5,
+      "speaker": "NOOR",
+      "text": "Photographs do not get to be dated tomorrow.",
+      "start_seconds": 106.3,
+      "end_seconds": 109.5
+    },
+    {
+      "scene_index": 5,
+      "speaker": "MAYA",
+      "text": "This one does. And he is wearing Elias's coat.",
+      "start_seconds": 109.85,
+      "end_seconds": 113.45
+    },
+    {
+      "scene_index": 6,
+      "speaker": "ELIAS",
+      "text": "He has my face because the sea keeps what it is owed, Maya.",
+      "start_seconds": 117.8,
+      "end_seconds": 123.0
+    },
+    {
+      "scene_index": 6,
+      "speaker": "MAYA",
+      "text": "Or because father asked it to. A brother for a brother, that was the price.",
+      "start_seconds": 123.35,
+      "end_seconds": 129.35
+    },
+    {
+      "scene_index": 6,
+      "speaker": "ELIAS",
+      "text": "Then tonight it collects. Unless we answer together.",
+      "start_seconds": 129.7,
+      "end_seconds": 132.9
+    },
+    {
+      "scene_index": 6,
+      "speaker": "NOOR",
+      "text": "Whatever you two are planning, I am not filming it. I am helping.",
+      "start_seconds": 133.25,
+      "end_seconds": 138.45
+    },
+    {
+      "scene_index": 7,
+      "speaker": "MAYA",
+      "text": "Gull Rock light answering. We see you. Come home by the lamp.",
+      "start_seconds": 142.8,
+      "end_seconds": 147.6
+    },
+    {
+      "scene_index": 7,
+      "speaker": "ELIAS",
+      "text": "Tell him his brother kept the light. Tell him we kept it too.",
+      "start_seconds": 147.95,
+      "end_seconds": 153.15
+    },
+    {
+      "scene_index": 7,
+      "speaker": "NOOR",
+      "text": "Signal is fading, Maya. Whatever you say, say it now.",
+      "start_seconds": 153.5,
+      "end_seconds": 157.5
+    },
+    {
+      "scene_index": 7,
+      "speaker": "MAYA",
+      "text": "You are not lost. You were only waiting for us to answer.",
+      "start_seconds": 157.85,
+      "end_seconds": 162.65
+    }
+  ]
+}

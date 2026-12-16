@@ -1,0 +1,26 @@
+{
+  "film_title": "The Last Signal",
+  "scenes": 7,
+  "characters": 3,
+  "dialogue_lines": 28,
+  "dialogue_words": 320,
+  "total_duration_seconds": 165.8,
+  "clip_segments": 23,
+  "continuity_warnings": {
+    "low": 1,
+    "medium": 2,
+    "high": 0,
+    "total": 3
+  },
+  "peak_drift_risk": 18,
+  "jobs_emitted": 37,
+  "jobs_by_backend": {
+    "wan22_jobs": 23,
+    "ltx_comfyui_workflows": 7,
+    "hosted_api_payloads": 7
+  },
+  "runtime_ms": 9.23,
+  "demo_script_runtime_ms": 2104.12,
+  "package_validation": "passed",
+  "test_count": 26
+}

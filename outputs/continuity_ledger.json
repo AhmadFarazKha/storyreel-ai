@@ -1,0 +1,181 @@
+[
+  {
+    "scene_index": 1,
+    "location": "Lighthouse Control Room",
+    "time_of_day": "Night",
+    "characters_present": [
+      "MAYA",
+      "ELIAS"
+    ],
+    "wardrobe": {
+      "MAYA": "a mustard-yellow raincoat over a charcoal sweater and dark jeans",
+      "ELIAS": "a worn navy peacoat, cream scarf and brown leather boots"
+    },
+    "props": [
+      "radio",
+      "logbook",
+      "signal lamp"
+    ],
+    "drift_risk_score": 18,
+    "risk_level": "low",
+    "warnings": [
+      {
+        "scene_index": 1,
+        "code": "speaker_not_placed",
+        "severity": "medium",
+        "character": "ELIAS",
+        "message": "ELIAS has dialogue in scene 1 but is never named in the action lines; the render prompt may omit or misplace them.",
+        "points": 18
+      }
+    ]
+  },
+  {
+    "scene_index": 2,
+    "location": "Lighthouse Control Room",
+    "time_of_day": "Night",
+    "characters_present": [
+      "MAYA",
+      "ELIAS"
+    ],
+    "wardrobe": {
+      "MAYA": "a mustard-yellow raincoat over a charcoal sweater and dark jeans",
+      "ELIAS": "a worn navy peacoat, cream scarf and brown leather boots"
+    },
+    "props": [
+      "radio",
+      "logbook"
+    ],
+    "drift_risk_score": 8,
+    "risk_level": "low",
+    "warnings": [
+      {
+        "scene_index": 2,
+        "code": "prop_disappears",
+        "severity": "low",
+        "character": "",
+        "message": "Prop 'signal lamp' was in play in the previous scene at Lighthouse Control Room and is not mentioned here.",
+        "points": 8
+      }
+    ]
+  },
+  {
+    "scene_index": 3,
+    "location": "Lighthouse Gallery",
+    "time_of_day": "Night",
+    "characters_present": [
+      "MAYA",
+      "ELIAS"
+    ],
+    "wardrobe": {
+      "MAYA": "a mustard-yellow raincoat over a charcoal sweater and dark jeans",
+      "ELIAS": "a worn navy peacoat, cream scarf and brown leather boots"
+    },
+    "props": [
+      "lantern",
+      "signal lamp",
+      "boat"
+    ],
+    "drift_risk_score": 0,
+    "risk_level": "low",
+    "warnings": []
+  },
+  {
+    "scene_index": 4,
+    "location": "Harbour Steps",
+    "time_of_day": "Dawn",
+    "characters_present": [
+      "MAYA",
+      "NOOR"
+    ],
+    "wardrobe": {
+      "MAYA": "a charcoal sweater and dark jeans, raincoat folded over one arm",
+      "NOOR": "an olive field jacket over a white shirt and black trousers"
+    },
+    "props": [
+      "logbook",
+      "brass key",
+      "rope",
+      "boat"
+    ],
+    "drift_risk_score": 18,
+    "risk_level": "low",
+    "warnings": [
+      {
+        "scene_index": 4,
+        "code": "wardrobe_change",
+        "severity": "medium",
+        "character": "MAYA",
+        "message": "MAYA wardrobe changed from 'a mustard-yellow raincoat over a charcoal sweater and dark jeans' to 'a charcoal sweater and dark jeans, raincoat folded over one arm' across a location change; confirm the change is intentional.",
+        "points": 18
+      }
+    ]
+  },
+  {
+    "scene_index": 5,
+    "location": "Old Lamp Room",
+    "time_of_day": "Morning",
+    "characters_present": [
+      "MAYA",
+      "NOOR"
+    ],
+    "wardrobe": {
+      "MAYA": "a charcoal sweater and dark jeans, raincoat folded over one arm",
+      "NOOR": "an olive field jacket over a white shirt and black trousers"
+    },
+    "props": [
+      "brass key",
+      "photograph",
+      "phone"
+    ],
+    "drift_risk_score": 0,
+    "risk_level": "low",
+    "warnings": []
+  },
+  {
+    "scene_index": 6,
+    "location": "Harbour Pier",
+    "time_of_day": "Golden Hour",
+    "characters_present": [
+      "MAYA",
+      "ELIAS",
+      "NOOR"
+    ],
+    "wardrobe": {
+      "MAYA": "a charcoal sweater and dark jeans, raincoat folded over one arm",
+      "ELIAS": "a worn navy peacoat, cream scarf and brown leather boots",
+      "NOOR": "an olive field jacket over a white shirt and black trousers"
+    },
+    "props": [
+      "photograph",
+      "rope",
+      "boat"
+    ],
+    "drift_risk_score": 0,
+    "risk_level": "low",
+    "warnings": []
+  },
+  {
+    "scene_index": 7,
+    "location": "Lighthouse Control Room",
+    "time_of_day": "Night",
+    "characters_present": [
+      "MAYA",
+      "ELIAS",
+      "NOOR"
+    ],
+    "wardrobe": {
+      "MAYA": "a charcoal sweater and dark jeans, raincoat folded over one arm",
+      "ELIAS": "a worn navy peacoat, cream scarf and brown leather boots",
+      "NOOR": "an olive field jacket over a white shirt and black trousers"
+    },
+    "props": [
+      "radio",
+      "logbook",
+      "signal lamp",
+      "key"
+    ],
+    "drift_risk_score": 0,
+    "risk_level": "low",
+    "warnings": []
+  }
+]

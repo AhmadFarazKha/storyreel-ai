@@ -1,0 +1,41 @@
+[
+  {
+    "name": "MAYA",
+    "slug": "maya",
+    "appearance": "a woman in her mid-thirties, warm brown eyes, dark wavy hair tied back, a small scar through her left eyebrow, expressive hands",
+    "wardrobe": "a mustard-yellow raincoat over a charcoal sweater and dark jeans",
+    "voice_note": "warm alto voice, measured pace, pauses before hard truths",
+    "seed": 1871642620,
+    "first_scene": 1,
+    "dialogue_lines": 13,
+    "dialogue_words": 160,
+    "source": "declared",
+    "prompt_descriptor": "MAYA: a woman in her mid-thirties, warm brown eyes, dark wavy hair tied back, a small scar through her left eyebrow, expressive hands; wearing a mustard-yellow raincoat over a charcoal sweater and dark jeans"
+  },
+  {
+    "name": "ELIAS",
+    "slug": "elias",
+    "appearance": "a man in his early forties, silver-streaked hair cut short, deep-set grey eyes, weathered skin, a calm deliberate posture",
+    "wardrobe": "a worn navy peacoat, cream scarf and brown leather boots",
+    "voice_note": "low gravelly baritone, slow deliberate delivery, dry humour under pressure",
+    "seed": 1824005352,
+    "first_scene": 1,
+    "dialogue_lines": 9,
+    "dialogue_words": 93,
+    "source": "declared",
+    "prompt_descriptor": "ELIAS: a man in his early forties, silver-streaked hair cut short, deep-set grey eyes, weathered skin, a calm deliberate posture; wearing a worn navy peacoat, cream scarf and brown leather boots"
+  },
+  {
+    "name": "NOOR",
+    "slug": "noor",
+    "appearance": "a woman in her mid-twenties, bright hazel eyes, curly black hair, a quick half-smile, lean athletic build",
+    "wardrobe": "an olive field jacket over a white shirt and black trousers",
+    "voice_note": "bright clear voice, fast when excited, softens on names that matter",
+    "seed": 1358614860,
+    "first_scene": 4,
+    "dialogue_lines": 6,
+    "dialogue_words": 67,
+    "source": "declared",
+    "prompt_descriptor": "NOOR: a woman in her mid-twenties, bright hazel eyes, curly black hair, a quick half-smile, lean athletic build; wearing an olive field jacket over a white shirt and black trousers"
+  }
+]
